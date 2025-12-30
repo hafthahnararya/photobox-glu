@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photobox</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index-script.js" defer></script>
+</head>
+<body>
+  <!-- BACKGROUND VIDEO -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="background.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero">
+    <div class="left-side">
+      <div class="title">
+        <img src="title.png">
+      </div>
+      <div class="banner">
+        <img src="banner.png">
+      </div>
+    </div>
+
+    <div class="divider">
+      <img src="divider.png">
+    </div>
+
+    <div class="right-side">
+      <div class="select-title">
+        <img src="select.png">
+      </div>
+
+      <div class="frame-container">
+        <a href="photobox.html" class="frame" data-frame="frame1">
+          <img src="frame-one.png" id="frame1">
+        </a>
+
+        <a href="photobox.html" class="frame" data-frame="frame2">
+          <img src="frame-two.png" id="frame2">
+        </a>
+
+        <a href="photobox.html" class="frame" data-frame="frame3">
+          <img src="frame-three.png" id="frame3">
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

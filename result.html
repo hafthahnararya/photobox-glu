@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photobooth Result</title>
+
+  <link rel="stylesheet" href="result-style.css" />
+  <script src="result.js" defer></script>
+</head>
+
+<body>
+    <!-- BACKGROUND VIDEO -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="background.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="result-wrapper">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-column">
+      <img src="photo-title.png" class="section-title" alt="Photo Title">
+
+      <div class="photo-list" id="photoList">
+        <!-- photos injected by JS -->
+      </div>
+    </div>
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+      <img src="final-photo.png" class="section-title" alt="Final Result Title">
+
+      <div class="final-layout">
+
+        <!-- FRAME -->
+        <div class="frame-column">
+
+          <div class="frame-preview-wrapper">
+            <div class="frame-container">
+              <div class="frame-preview" id="framePreview">
+                <!-- photos injected by JS -->
+                <img class="overlay" alt="Frame Overlay">
+              </div>
+            </div>
+          </div>
+
+          <button id="downloadAllBtn">Download Full Strip</button>
+        </div>
+
+        <!-- SIDE IMAGE -->
+        <img src="side-image.png" class="side-image" alt="Side Decoration">
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

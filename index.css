@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(255, 242, 223);
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;      /* fill screen */
+  z-index: -1;            /* send behind everything */
+  pointer-events: none;   /* allow clicks through */
+}
+
+.hero{
+    display: flex;
+    justify-content: space-around;
+    padding: 4em;
+}
+
+.left-side{
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+}
+
+/* .right-side{
+    background-color: aqua;
+} */
+
+.frame-container{
+    display: flex;
+    justify-content: space-between;
+    margin: 1em;
+}
+
+.frame img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.frame img:hover {
+  transform: rotate(5deg);
+}
+
+.banner img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: block;
+}
+
+.banner img:hover {
+  transform: rotate(5deg);
+}
+
+@keyframes spinFast {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(1440deg); /* 4 full spins */
+  }
+}
+
+.banner img.spin {
+  animation: spinFast 0.6s ease-in-out;
+}

@@ -1,0 +1,130 @@
+/* General */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #111;
+  font-family: sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;          /* fixed header height */
+  padding: 0 1em;
+  background-color: #111;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.header .inner-header {
+  flex: 1 1 auto;       /* allows shrinking on small screens */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;         /* necessary for flex-shrink to work */
+}
+
+.header img {
+  max-height: 100%;      /* scale to header height */
+  max-width: 100%;       /* prevent overflow horizontally */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.inner-header a img {
+  height: 60%;  /* smaller than the middle logo */
+  width: auto;
+  object-fit: contain;
+}
+
+/* Camera Grid */
+.camera-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 2vh 0;
+  background-color: black;
+}
+
+.camera-container {
+  display: flex;
+  flex-direction: column; /* two rows */
+  gap: 1vh;
+}
+
+.inner-camera-container {
+  display: flex;
+  gap: 0.5vw;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.inner-camera-container video {
+  width: 30vw;
+  height: 16.875vw;
+  object-fit: cover;
+  border-radius: 0.5vw;
+  background: black;
+}
+
+.countdown-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 4em;
+  color: white;
+  display: none;
+  pointer-events: none;
+  text-shadow: 2px 2px 4px black;
+  z-index: 10;
+  text-align: center;
+}
+
+.button-container{
+    display: flex;
+  justify-content: center;
+}
+
+.start{
+  margin-top: 0.6em;
+  padding: 0.5em 1em;
+  border: none;
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .header {
+    height: 60px;  /* slightly smaller */
+  }
+  .inner-camera-container video {
+    width: 45vw;
+    height: 25.3125vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    height: auto;        /* let header grow vertically */
+    padding: 0.5em;
+    gap: 0.5em;
+  }
+
+  .header .inner-header {
+    width: 100%;         /* each item full width */
+    justify-content: center;
+  }
+
+  .header img {
+    max-height: 50px;    /* scale down for small screens */
+  }
+}
+
